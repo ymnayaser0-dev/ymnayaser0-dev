@@ -7,12 +7,7 @@
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
 
-<details>
-<summary><strong>🎵 Busy Coding & Vibing To</strong></summary>
 
-🎧 Coding with music and learning something new!
-
-</details>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=yomnayaser0-dev&style=flat&color=orange&label=PROFILE+VIEWS)
 
@@ -40,7 +35,8 @@ class AboutMe:
         self.username = "yomnayaser0-dev"
         self.role = "AI Student"
 
-        self.languages = [
+        self.languages =
+        [
             "Python",
             "C++",
             "C#",
@@ -48,7 +44,8 @@ class AboutMe:
             "CSS"
         ]
 
-        self.interests = [
+        self.interests =
+        [
             "Artificial Intelligence",
             "Machine Learning",
             "Programming",
